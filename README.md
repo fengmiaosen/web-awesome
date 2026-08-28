@@ -1,3 +1,5 @@
+
+
 # web-awesome
 
 > 好玩的前端小玩意
@@ -206,7 +208,7 @@
  * 基于JavaScript的桌面app开发 [electron](http://electron.atom.io/)
 
 # 手机传感器
- * Apple Force Touch支持 [pressure] (https://github.com/yamartino/pressure)
+ * Apple Force Touch支持 [pressure](https://github.com/yamartino/pressure)
  
 # NodeJS web框架
   
@@ -214,5 +216,4 @@
   * 基于Vue的服务端渲染应用框架 [nuxt.js](https://github.com/nuxt/nuxt.js)
   * 基于react的服务端渲染应用框架 [next.js](https://github.com/zeit/next.js)
   * 基于ssh2的纯js实现scp [node-scp](https://github.com/spmjs/node-scp2)
-  * electron开发完整框架 [electron-forge](https://github.com/electron-userland/electron-forge?utm_source=nodeweekly&utm_medium=email)
-  
+   * electron开发完整框架 [electron-forge](https://github.com/electron-userland/electron-forge?utm_source=nodeweekly&utm_medium=email)
